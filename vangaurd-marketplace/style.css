@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-box {
+    width: 30px;
+    height: 30px;
+    background: teal;
+    border-radius: 5px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav .active {
+    color: teal;
+}
+
+.cta {
+    background: teal;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #1e2f3f, #3a556a);
+    color: white;
+    padding: 80px 40px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.hero span {
+    color: #4fd1c5;
+}
+
+.hero .sub {
+    margin-bottom: 20px;
+}
+
+.primary {
+    background: #4fd1c5;
+    border: none;
+    padding: 12px 20px;
+    margin-right: 10px;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 12px 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    background: #2c3e50;
+    color: white;
+    border-radius: 10px;
+}
+
+.highlight {
+    background: linear-gradient(to right, teal, #6dd5ed);
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.stats h2 {
+    color: teal;
+}
+
+/* CTA */
+.cta-section {
+    text-align: center;
+    padding: 50px;
+    background: #f5f5f5;
+}
+
+.cta-section button {
+    background: #1e3a5f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    background: #2c3e50;
+    color: white;
+}
